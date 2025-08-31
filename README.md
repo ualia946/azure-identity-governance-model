@@ -12,7 +12,7 @@ Este repositorio documenta la implementación de un **modelo de gobierno de iden
 
 La arquitectura se centra en un flujo de delegación que empodera a los líderes de proyecto sin sacrificar el control centralizado, reduciendo la carga operativa del equipo de administración global.
 
-![Diagrama de Arquitectura de Gobierno de Identidades y Roles en Azure](images/arquitectura-de-gobernanza-de-identidades-roles-azure.jpg)
+![Diagrama de Arquitectura de Gobierno de Identidades y Roles en Azure](images/arquitectura-de-gobernanza-de-identidades-roles-azure.png)
 
 El modelo funciona de la siguiente manera:
 
